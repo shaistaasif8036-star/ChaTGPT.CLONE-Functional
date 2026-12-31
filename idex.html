@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatGPT Functional Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <h2>ChatGPT</h2>
+
+            <button id="newChat">+ New Chat</button>
+
+            <h3>Chat History</h3>
+            <div id="chatHistory"></div>
+
+            <div class="sidebar-footer">
+                <p>AI Chat Assistant</p>
+                <p>My ChatGPT Clone</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <h2>My ChatGPT</h2>
+                <span>AI Assistant</span>
+            </header>
+
+            <section class="chat-area" id="chatArea">
+
+                <div class="welcome" id="welcome">
+                    <h1>How can I help you today?</h1>
+                    <p>Ask me anything!</p>
+                </div>
+
+                <div id="messages"></div>
+
+            </section>
+
+            <div class="input-area">
+
+                <form id="chatForm">
+
+                    <textarea
+                        id="userInput"
+                        placeholder="Message ChatGPT..."
+                        rows="1"
+                        required
+                    ></textarea>
+
+                    <button type="submit" id="sendBtn">
+                        Send
+                    </button>
+
+                </form>
+
+                <p class="disclaimer">
+                    AI can make mistakes. Check important information.
+                </p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
